@@ -1,0 +1,324 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 1525
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 18 Tf
+20.6999999999999993 TL
+0 g
+186.9377952755905881 785.1970866141732586 Td
+(SVRAS Vulnerability Report) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+39.6850393700787407 742.6774015748030706 Td
+(Project: Smart Inventory Management System) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+39.6850393700787407 722.8348818897637784 Td
+(Scan Date: 5/28/2026, 4:10:57 PM) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+39.6850393700787407 702.9923622047243725 Td
+(Risk Score: 0) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+39.6850393700787407 683.1498425196850803 Td
+(Total CVEs: 0) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+39.6850393700787407 649.1340944881889072 Td
+(CVE Table) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0 g
+39.6850393700787407 626.4569291338582389 Td
+(ID) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0 g
+155.9055118110236435 626.4569291338582389 Td
+(Severity) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0 g
+240.9448818897637921 626.4569291338582389 Td
+(Score) Tj
+ET
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0 g
+311.8110236220472871 626.4569291338582389 Td
+(Description) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+39.6850393700787407 581.1025984251967884 Td
+(Summary) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+39.6850393700787407 558.42543307086612 Td
+(This report covers 0 vulnerabilities with an average risk score of 0.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+39.6850393700787407 538.5829133858267141 Td
+(Severity breakdown: Critical \(0\), High \(0\), Medium \(0\), Low \(0\), Unknown \(0\).) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R ]
+/Count 1
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+6 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+/F3 7 0 R
+/F4 8 0 R
+/F5 9 0 R
+/F6 10 0 R
+/F7 11 0 R
+/F8 12 0 R
+/F9 13 0 R
+/F10 14 0 R
+/F11 15 0 R
+/F12 16 0 R
+/F13 17 0 R
+/F14 18 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+19 0 obj
+<<
+/Producer (jsPDF 4.2.1)
+/CreationDate (D:20260528161110+05'00')
+>>
+endobj
+20 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 21
+0000000000 65535 f 
+0000001729 00000 n 
+0000003546 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000001786 00000 n 
+0000001911 00000 n 
+0000002041 00000 n 
+0000002174 00000 n 
+0000002311 00000 n 
+0000002434 00000 n 
+0000002563 00000 n 
+0000002695 00000 n 
+0000002831 00000 n 
+0000002959 00000 n 
+0000003086 00000 n 
+0000003215 00000 n 
+0000003348 00000 n 
+0000003450 00000 n 
+0000003794 00000 n 
+0000003880 00000 n 
+trailer
+<<
+/Size 21
+/Root 20 0 R
+/Info 19 0 R
+/ID [ <B027DD8C33FD202C4720EA4A2D3CA5EF> <B027DD8C33FD202C4720EA4A2D3CA5EF> ]
+>>
+startxref
+3984
+%%EOF
